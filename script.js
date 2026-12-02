@@ -78,3 +78,16 @@ const show = true
 console.log(show && "Text visible"); /* si show egal true afficher text visible*/
 
 
+/* les callbacks */
+
+function processUser(action) {
+    const name = "Djoby"
+    action(name)
+}
+
+
+processUser((name) => {
+    console.log(name)
+})
+
+
