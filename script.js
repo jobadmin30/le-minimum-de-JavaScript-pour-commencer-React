@@ -1,8 +1,8 @@
-// /* les variable (let, const)*/
+/* les variable (let, const)*/
 
-// let age = 25;
-// age = 20;
-// console.log(age); /*20*/
+let age = 25;
+age = 20;
+console.log(age); /*20*/
 
 // const name = "Djoby";
 // name = "SEM";
@@ -16,8 +16,40 @@ function dirBonjour(name) {
 }
 
 console.log(dirBonjour("Djoby")); // Bonjour Djoby
+
 // 2. Fonction fléchée
 // Même résultat, écriture plus courte : pas de { } ni de return.
 const dirSalut = (name) => `Bonjour ${name}`;
 
 console.log(dirSalut("Djoby")); // Bonjour Djoby
+
+/* objet */
+
+const user = {
+  id: 1,
+  name: "Djoby",
+};
+
+console.log(user.id);
+
+/*les tableau*/
+
+const nombres = [1, 2, 3, 4];
+const double = nombres.map((nombre) => nombre * 2);
+console.log(double);
+
+// 4- la destructuration
+
+const person = {
+  firstName: "Djoby",
+  ages: 22,
+};
+
+const { firstName, ages } = person;
+console.log(firstName, ages);
+
+const fruit = ["banane", "pomme"];
+const [premier, deuxieme] = fruit;
+console.log(premier, deuxieme);
+
+
