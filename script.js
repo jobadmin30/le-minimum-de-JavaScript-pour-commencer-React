@@ -72,22 +72,32 @@ console.log(msg);
 /* Les operateur terniaire et logique*/
 
 const isLogget = true;
-console.log(isLogget ? "WELCOM" : "CONNECTEZ-VOUS"); /* si isLogget = true affiche WELCOM sinon affiche CONNECTEZ-VOUS*/  
+console.log(
+  isLogget ? "WELCOM" : "CONNECTEZ-VOUS",
+); /* si isLogget = true affiche WELCOM sinon affiche CONNECTEZ-VOUS*/
 
-const show = true 
-console.log(show && "Text visible"); /* si show egal true afficher text visible*/
-
+const show = true;
+console.log(
+  show && "Text visible",
+); /* si show egal true afficher text visible*/
 
 /* les callbacks */
 
 function processUser(action) {
-    const name = "Djoby"
-    action(name)
+  const name = "Djoby";
+  action(name);
 }
 
-
 processUser((name) => {
-    console.log(name)
-})
+  console.log(name);
+});
 
+/* async await et fetch */
 
+async function getData() {
+  const res = await fetch("https://jsonplaceholder.typicode.com/users");
+  const data = await res.json();
+  console.log(data);
+}
+
+getData()
