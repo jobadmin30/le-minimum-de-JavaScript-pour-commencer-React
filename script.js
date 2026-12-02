@@ -52,4 +52,13 @@ const fruit = ["banane", "pomme"];
 const [premier, deuxieme] = fruit;
 console.log(premier, deuxieme);
 
+// 5 - les operateur de regroupement et decomposition
 
+const arr1 = [1, 2];
+const arr2 = [...arr1, 3, 4];
+console.log(arr2);
+
+const users1 = { names: "SEM", year: 2020 };
+const users2 = { ...users1, names: "job", year: 2022 };
+
+console.log(users2);
