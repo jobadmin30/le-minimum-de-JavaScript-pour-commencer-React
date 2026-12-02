@@ -62,3 +62,19 @@ const users1 = { names: "SEM", year: 2020 };
 const users2 = { ...users1, names: "job", year: 2022 };
 
 console.log(users2);
+
+/* les chaine de caractere modele*/
+
+const nom = "Beda";
+const msg = `Welcome ${nom}`;
+console.log(msg);
+
+/* Les operateur terniaire et logique*/
+
+const isLogget = true;
+console.log(isLogget ? "WELCOM" : "CONNECTEZ-VOUS"); /* si isLogget = true affiche WELCOM sinon affiche CONNECTEZ-VOUS*/  
+
+const show = true 
+console.log(show && "Text visible"); /* si show egal true afficher text visible*/
+
+
