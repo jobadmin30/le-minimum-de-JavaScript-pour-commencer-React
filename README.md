@@ -1,7 +1,7 @@
 # les variable (let, const)
 let age = 25;
 age = 20;
-console.log(age); /*20*/
+console.gilog(age); /*20*/
 
 
 const name = "Djoby";
