@@ -7,4 +7,4 @@ console.log(age); /*20*/
 
 const name = "Djoby";
 name = "SEM"
-console.log(name);
+console.log(name); /*Uncaught TypeError: Assignment to constant variable.*/
